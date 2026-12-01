@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:4011/api";
+const API_URL = "https://portfolio-api-1lnr.onrender.com/api";
 
 function textoSeguro(valor) {
     return String(valor ?? "").replace(/[&<>"']/g, caractere => ({
@@ -15,9 +15,9 @@ function criarCartao(atividade) {
     const card = document.createElement("article");
     card.className = "activity-card";
 
-    const arquivo = atividade.arquivo_url
-        ? `http://localhost:4011${atividade.arquivo_url}`
-        : null;
+const arquivo = atividade.arquivo_url
+    ? `https://portfolio-api-1lnr.onrender.com${atividade.arquivo_url}`
+    : null;
 
     card.innerHTML = `
         <div class="activity-meta">

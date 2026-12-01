@@ -1,2 +1,2 @@
-// Se o frontend estiver em outro endereço, altere esta URL.
-const API_BASE = "http://localhost:4011/api";
+// URL da API hospedada no Render.
+const API_BASE = "https://portfolio-api-1lnr.onrender.com/api";

@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:4011/api";
+const API_URL = "https://portfolio-api-1lnr.onrender.com/api";
 
 document.getElementById("login-form").addEventListener("submit", async evento => {
   evento.preventDefault();

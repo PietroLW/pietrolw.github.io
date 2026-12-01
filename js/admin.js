@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:4011/api";
+const API_URL = "https://portfolio-api-1lnr.onrender.com/api";
 const token = sessionStorage.getItem("portfolio_token");
 
 const form = document.getElementById("activity-form");
