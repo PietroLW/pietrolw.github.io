@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login administrativo | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/login.js" defer></script>
+  </head>
+  <body>
+    <header class="page-header compact">
+      <div class="container">
+        <nav><a href="index.html">← Voltar ao início</a></nav>
+        <p class="eyebrow">ÁREA RESTRITA</p>
+        <h1>Acesso administrativo</h1>
+        <p>Entre para gerenciar os registros do portfólio.</p>
+      </div>
+    </header>
+    <main class="container narrow">
+      <form id="login-form" class="panel form-grid">
+        <label
+          >E-mail<input
+            type="email"
+            name="email"
+            value="aluno@portfolio.local"
+            required
+        /></label>
+        <label
+          >Senha<input
+            type="password"
+            name="senha"
+            required
+            autocomplete="current-password"
+        /></label>
+        <button type="submit">Entrar</button>
+        <p id="login-message" class="status-message" aria-live="polite"></p>
+      </form>
+    </main>
+  </body>
+</html>

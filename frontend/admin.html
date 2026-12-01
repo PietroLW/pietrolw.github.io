@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel administrativo | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/admin.js" defer></script>
+  </head>
+  <body>
+    <header class="page-header compact">
+      <div class="container">
+        <nav>
+          <a href="index.html">Ver portfólio</a
+          ><button type="button" class="button-secondary" id="logout-button">
+            Sair
+          </button>
+        </nav>
+        <p class="eyebrow">ÁREA RESTRITA</p>
+        <h1>Gerenciar atividades</h1>
+        <p>Cadastre, edite e exclua registros do portfólio.</p>
+      </div>
+    </header>
+    <main class="container admin-layout">
+      <section class="panel">
+        <h2 id="form-title">Nova atividade</h2>
+        <form id="activity-form" class="form-grid">
+          <input type="hidden" name="id" />
+          <label
+            >Instituição
+            <select name="instituicao" required>
+              <option value="SESI">SESI</option>
+              <option value="SENAI">SENAI</option>
+            </select>
+          </label>
+          <label
+            >Seção
+            <select name="secao_id" required>
+              <option value="">Selecione a seção (ID)</option>
+            </select>
+          </label>
+          <p class="hint">
+            Selecione a seção pelo nome e informe o ID correspondente no campo
+            abaixo, conforme os IDs cadastrados no banco.
+          </p>
+          <label
+            >ID da seção<input
+              type="number"
+              name="secao_id_manual"
+              min="1"
+              required
+          /></label>
+          <label
+            >Área (ID)<input type="number" name="area_id" min="1" required
+          /></label>
+          <label
+            >Bimestre (1 a 4; deixe vazio para seção anual)<input
+              type="number"
+              name="bimestre"
+              min="1"
+              max="4"
+          /></label>
+          <label
+            >Título<input type="text" name="titulo" maxlength="50" required
+          /></label>
+          <label
+            >Tipo de registro
+            <select name="tipo_registro" required>
+              <option value="texto">Texto</option>
+              <option value="projeto">Projeto</option>
+              <option value="codigo">Código</option>
+              <option value="imagem">Imagem</option>
+              <option value="video">Vídeo</option>
+              <option value="relatorio">Relatório técnico</option>
+              <option value="documento">Documento</option>
+            </select>
+          </label>
+          <label class="full"
+            >Descrição / conteúdo<textarea
+              name="conteudo_texto"
+              rows="5"
+            ></textarea>
+          </label>
+          <label class="full"
+            >Arquivo (opcional)<input type="file" name="arquivo"
+          /></label>
+          <div class="form-actions full">
+            <button type="submit">Salvar atividade</button
+            ><button type="button" class="button-secondary" id="cancel-edit">
+              Limpar
+            </button>
+          </div>
+          <p
+            id="admin-message"
+            class="status-message full"
+            aria-live="polite"
+          ></p>
+        </form>
+      </section>
+      <section class="panel">
+        <div class="section-heading">
+          <h2>Atividades cadastradas</h2>
+          <button type="button" class="button-secondary" id="refresh-button">
+            Atualizar
+          </button>
+        </div>
+        <div id="admin-activity-list" class="activity-list"></div>
+      </section>
+    </main>
+  </body>
+</html>

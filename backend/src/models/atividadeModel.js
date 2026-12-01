@@ -34,7 +34,7 @@ export const atividadeModel = conn.define(
 
         bimestre: {
             type: DataTypes.INTEGER,
-            allowNull: false,
+            allowNull: true,
             validate: {
                 min: {
                     args: [1],
@@ -45,6 +45,11 @@ export const atividadeModel = conn.define(
                     msg: "O bimestre deve ser no máximo 4."
                 }
             }
+        },
+        
+        instituicao: {
+            type: DataTypes.ENUM("SESI", "SENAI"),
+            allowNull: false
         },
 
         arquivo_url: {
