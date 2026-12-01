@@ -3,7 +3,7 @@ import app from "./app.js";
 import { conn } from "./config/conn.js";
 import "./models/index.js";
 
-const PORT = 4011;
+const PORT = process.env.PORT || 4011;
 
 const iniciarServidor = async () => {
     try {
